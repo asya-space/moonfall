@@ -8,8 +8,18 @@ import { initStarsBackground } from './starsBackground.js';
 import { gameLoop } from './game/loop.js';
 import './game/input.js';
 
-let gameRunning = false;
-// how to follow by state of the game
+let gameStarted = false;
+
+function gameStart() {
+    const startPopUp = document.querySelector('.start');
+    const startBtn = document.querySelector('.start__btn');
+
+    startBtn.addEventListener('click', () => {
+        gameStarted = true;
+        startPopUp.classList.add('hidden');
+        requestAnimationFrame(gameLoop);
+    });
+}
 
 initStarsBackground();
 function initGame() {
@@ -18,7 +28,7 @@ function initGame() {
         createGround();
         createPlatforms();
         createEnemy();
-        gameLoop();
+        gameStart();
     });
 };
 initGame();

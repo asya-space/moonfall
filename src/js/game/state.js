@@ -1,5 +1,6 @@
-import { hero } from '../hero/hero';
-import { boss } from '../boss/boss';
+import { hero } from '../hero/hero.js';
+import { boss } from '../boss/boss.js';
+import { gameLoop } from './loop.js';
 
 const game = {
     state: 'playing'
@@ -11,10 +12,6 @@ function gameOver() {
     if (hero.hp <= 0) {
         failePopUp.classList.remove('hidden');
     }
-
-    retryBtn.addEventListener('click', () => {
-        game.state = 'playing';
-    })
 }
 
 function gameWin() {
