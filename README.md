@@ -1,6 +1,6 @@
-# Sailor Mercury Mini Game
+# Moonfall Mini Game
 
-A small 2D platformer inspired by Sailor Moon, built with Vanilla JavaScript and the HTML5 Canvas API.
+A small 2D platformer inspired by anime TV-series, built with Vanilla JavaScript and the HTML5 Canvas API.
 
 The project is currently under active development. At the moment, the core rendering system and basic game objects are being implemented, providing the foundation for future gameplay mechanics.
 
@@ -27,16 +27,16 @@ Screenshot<br>
 
 Current progress includes:
 
-✅ Character rendering
-✅ Enemy rendering
-✅ Platform rendering
-✅ Parallax background
-🚧 Game mechanics
-🚧 Physics
-🚧 Collision system
-🚧 Animations
-🚧 Sound effects
-🚧 Level design
+- ✅ Character rendering
+- ✅ Enemy rendering
+- ✅ Platform rendering
+- ✅ Parallax background
+- ✅ Game mechanics
+- ✅ Physics
+- ✅ Collision system
+- 🚧 Animations
+- 🚧 Sound effects
+- 🚧 Level design
 
 ## Roadmap
 - Player movement
