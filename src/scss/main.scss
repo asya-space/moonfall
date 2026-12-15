@@ -17,7 +17,7 @@ body {
     max-width: 1280px;
     height: 100vh;
     @include mix.flexVision();
-    font-family: 'Cinzel', serif;
+    font-family: var.$main();
     font-optical-sizing: auto;
     font-style: normal;
     background-color: #0a0a0a;
