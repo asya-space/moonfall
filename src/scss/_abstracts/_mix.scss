@@ -1,0 +1,45 @@
+@use './var.scss';
+
+@mixin flexVision {
+    display: var.$flx;
+    flex-direction: var.$col;
+    justify-content: var.$ctr;
+    align-items: var.$ctr;
+}
+
+@mixin popUp {
+    position: var.$fix;
+    inset: 0;
+    display: var.$flx;
+    justify-content: var.$ctr;
+    align-items: var.$ctr;
+    background: rgba(0, 0, 0, 0.75);
+}
+
+@mixin content {
+    width: min(500px, 900vw);
+    padding: 2rem;
+    border-radius: 20px;
+    background: linear-gradient(180deg,#25113d,#12071d);
+    text-align: var.$ctr;
+}
+
+@mixin title {
+    margin-bottom: 20px;
+    font-family: var.$title();
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+}
+
+@mixin subtitle {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    color: var.$white();
+}
+
+@mixin regular {
+    font-weight: 400;
+    font-size: 1.3rem;
+    color: var.$white();
+}
