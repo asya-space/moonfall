@@ -4,11 +4,6 @@ import { cameraX } from '../game/camera.js';
 import { basic } from '../../assets/images.js';
 
 const ground = [];
-/* const holes = [
-        {x: 990, w: 50, h:10},
-        {x: 2650, w: 50, h:10},
-        {x: 4250, w: 50, h:10}
-    ]; */
 
 const createGround = () => {
     ground.length = 0;
