@@ -25,8 +25,8 @@ bg5.src = '/parallax/1.png';
 
 
 // main character
-export const mercury = new Image();
-mercury.src = '/characters/mercury.svg';
+export const guardian = new Image();
+guardian.src = '/characters/guardian.svg';
 
 // enemies
 export const enemy1 = new Image();
@@ -70,7 +70,7 @@ bossStar.ratio = 53 / 48;
 const images = [
     bg1, bg2, bg3, bg5, 
     basic, stoneHand, 
-    mercury, 
+    guardian, 
     enemy1, enemy2, enemy3, enemy4, bossImg, 
     stick, starForPurple, redStar, bossStar
 ];

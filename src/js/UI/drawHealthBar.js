@@ -28,7 +28,7 @@ export function drawHeroHpBar() {
     ctx.fillStyle = '#87ceeb';
     ctx.font = 'bold 12px monospace';
     ctx.textAlign = 'left';
-    ctx.fillText('SAILOR MERCURY', 14, 55);
+    ctx.fillText('AZURA', 14, 55);
 
     // Staff icon
     ctx.fillStyle = '#ffcc00';
@@ -51,5 +51,5 @@ export function drawBossHpBar() {
         ctx.fillStyle = '#ffffff';
         ctx.font = 'bold 12px monospace';
         ctx.textAlign = 'center';
-        ctx.fillText(`NEHELENIA: ${Math.max(0, boss.hp)} / ${boss.maxHp}`, canvas.width/2, 28);
+        ctx.fillText(`Nerellia: ${Math.max(0, boss.hp)} / ${boss.maxHp}`, canvas.width/2, 28);
 };
