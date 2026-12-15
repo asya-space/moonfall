@@ -2,41 +2,25 @@
 @use '../_abstracts/mix.scss';
 
 .faile {
-    position: var.$fix;
-    inset: 0;
-    display: var.$flx;
-    justify-content: var.$ctr;
-    align-items: var.$ctr;
-    background: rgba(0, 0, 0, 0.75);
+    @include mix.popUp();
     backdrop-filter: blur(4px);
     z-index: 9999;
 
     &__content {
-        width: min(500px, 900vw);
-        padding: 2rem;
-        border-radius: 20px;
-        background: linear-gradient(180deg,#25113d,#12071d);
+        @include mix.content();
         border: 3px solid #ff69b4;
         box-shadow:
                 0 0 20px #ff69b4,
                 0 0 60px rgba(255,105,180,0.3);
-
-        text-align: var.$ctr;
     }
 
     &__title {
-        margin-bottom: 20px;
+        @include mix.title();
         color: #ff69b4;
-        font-family: var.$title();
-        font-weight: 400;
-        font-style: normal;
-        font-size: 2rem;
     }
 
     &__subtitle {
-        margin-bottom: 15px;
-        font-size: 1.5rem;
-        color: #ffffff;
+        @include mix.subtitle();
     }
 
     &__recap {

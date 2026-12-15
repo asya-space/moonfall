@@ -2,18 +2,48 @@
 @use '../_abstracts/mix.scss';
 
 .start {
-    position: var.$fix();
-    inset: 0;
-    display: var.$flx();
-    justify-content: var.$ctr;
-    align-items: var.$ctr;
+    @include mix.popUp();
     gap: 1rem;
-    background: rgba(0, 0, 0, 0.75);
     backdrop-filter: blur(6px);
     z-index: 1000;
 
+    &__content {
+        position: relative;
+        @include mix.content();
+        border: 3px solid #87cefa;
+        box-shadow:
+                0 0 20px #87cefa,
+                0 0 60px rgba(135,206,250,0.3);
+    }
+
+    &__img {
+        position: absolute;
+        bottom: -3px;
+        right: 0;
+        z-index: 0;
+    }
+
     &__title {
+        @include mix.title();
+        font-family: var.$main();
+        font-weight: 700;
         text-shadow: 0 0 15px #87cefa;
         color: #87cefa;
     }
+
+    &__subtitle {
+        @include mix.subtitle();
+        font-family: var.$title;
+    }
+
+    &__character {
+        margin-bottom: 10px;
+        @include mix.regular();
+        color: #87cefa;
+    }
+
+    &__controls {
+        @include mix.regular();
+    }
+
 }
