@@ -1,6 +1,6 @@
 # Moonfall Mini Game
 
-A small 2D platformer inspired by anime TV-series, built with Vanilla JavaScript and the HTML5 Canvas API.
+A small 2D platformer inspired by anime Sailor Moon TV-series, built with Vanilla JavaScript and the HTML5 Canvas API.
 
 The project is currently under active development. At the moment, the core rendering system and basic game objects are being implemented, providing the foundation for future gameplay mechanics.
 
