@@ -10,7 +10,8 @@
     &__content {
         position: relative;
         @include mix.content();
-        border: 3px solid #87cefa;
+        width: min(600px, 900vw);
+        border: 2px solid #87cefaaf;
         box-shadow:
                 0 0 20px #87cefa,
                 0 0 60px rgba(135,206,250,0.3);
@@ -18,16 +19,16 @@
 
     &__img {
         position: absolute;
-        bottom: -3px;
+        bottom: 0;
         right: 0;
         z-index: 0;
     }
 
     &__title {
         @include mix.title();
-        font-family: var.$main();
-        font-weight: 700;
-        text-shadow: 0 0 15px #87cefa;
+        font-size: 3rem;
+        font-weight: 600;
+        text-shadow: 0 0 10px #87cefa;
         color: #87cefa;
     }
 
@@ -44,6 +45,12 @@
 
     &__controls {
         @include mix.regular();
+    }
+
+    &__btn {
+        @include mix.button();
+        background: linear-gradient(90deg,#87cefa,#ffb6d9);
+        color: #4a246f;
     }
 
 }
