@@ -28,7 +28,7 @@ export function drawHeroHpBar() {
     ctx.fillStyle = '#87ceeb';
     ctx.font = 'bold 12px monospace';
     ctx.textAlign = 'left';
-    ctx.fillText('AZURA', 14, 55);
+    ctx.fillText('AMINO', 14, 55);
 
     // Staff icon
     ctx.fillStyle = '#ffcc00';

@@ -10,16 +10,23 @@ import './game/input.js';
 
 let gameStarted = false;
 
-function gameStart() {
-    const startPopUp = document.querySelector('.start');
-    const startBtn = document.querySelector('.start__btn');
-
-    startBtn.addEventListener('click', () => {
-        gameStarted = true;
-        startPopUp.classList.add('hidden');
-        requestAnimationFrame(gameLoop);
-    });
+function initStart() {
+    const start = document.querySelector('.start');
+    gameStarted = true;
+    start.classList.add('hidden');
+    requestAnimationFrame(gameLoop);
 }
+
+function gameStart() {
+    const startBtn = document.querySelector('.start__btn');
+    startBtn.addEventListener('click', () => initStart());
+
+    document.addEventListener('keydown', (e) => {
+        if (e.code === "Enter") {
+            initStart();
+        }
+    });
+};
 
 initStarsBackground();
 function initGame() {
@@ -29,6 +36,17 @@ function initGame() {
         createPlatforms();
         createEnemy();
         gameStart();
+        restartGame();
     });
 };
 initGame();
+export { initGame };
+
+function restartGame() {
+    const btnRetry = document.querySelector('.faile__btn');
+    btnRetry.addEventListener('click', () => {
+        document.querySelector('.faile').classList.add('hidden');
+        gameStart();
+        console.log('I see you');
+    });
+};
