@@ -5,6 +5,7 @@
 
 @use './_failed/failed';
 @use './_start/start';
+@use './_winner/winner';
 
 * { 
     margin: 0; 
@@ -53,17 +54,6 @@ body {
     box-shadow: 0 0 30px rgba(255, 105, 180, 0.5);
 }
 
-.winner {
-    display: none;
-}
-
 .hidden {
     display: none;
-}
-
-.winner {
-    &__up {
-        color: var.$pink;
-        font-size: 20px;
-    }
 }
