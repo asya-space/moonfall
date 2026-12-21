@@ -16,7 +16,7 @@ class Boss extends Enemy {
         this.y = y;
         this.h = h;
         this.w = h * bossImg.ratio;
-        this.hp = 200;
+        this.hp = 1;
         this.alive = true;
         this.maxHp = 200;
         this.state = 'fly';
@@ -202,9 +202,20 @@ class Boss extends Enemy {
     }
 }
 
-export const boss = new Boss(200, 4300, 250, {
+let boss = new Boss(200, 4300, 250, {
             left: 4300,
             right: 5450,
             top: 40,
             bottom: 290
         });
+
+function resetBoss() {
+    boss = new Boss(200, 4300, 250, {
+            left: 4300,
+            right: 5450,
+            top: 40,
+            bottom: 290
+        });
+};
+
+export { boss, resetBoss }; 
