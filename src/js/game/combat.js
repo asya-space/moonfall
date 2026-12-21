@@ -5,7 +5,8 @@ import { removeItem, isColliding } from '../utils/functions';
 
 import { boss } from '../boss/boss';
 
-import { game, gameOver } from '../game/state';
+import { game, gameOver, gameWin } from '../game/state';
+import { canvas } from '../utils/canvas';
 
 function enemiesTakeDamage() {
     const ballsToRemove = [],
@@ -40,10 +41,11 @@ function enemiesTakeDamage() {
             
             if (boss.hp <= 0 && !boss.isDead) {
                 boss.die();
+                gameWin();
             }
             deadEnemies.push(boss);
-            }
-        });
+        }
+    });
 
     removeItem(ballsToRemove, heroProjectiles); // delete used hero's balls
     removeItem(deadEnemies, enemies, boss);     // delete death enemies
@@ -52,6 +54,13 @@ function enemiesTakeDamage() {
 // enemies attacking
 function heroTakesDamage(projectiles, hero) {
     const attackToRemove = [];
+
+    if (hero.y > canvas.height) {
+        hero.hp = 0;
+        hero.alive = false;
+        game.state = 'gameOver';
+        gameOver();
+    }
     projectiles.forEach(attack => {
         if (isColliding(attack, hero)) {
                 hero.hitTimer = 30;

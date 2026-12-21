@@ -7,6 +7,7 @@ import { createEnemy } from './enemies/createEnemies.js';
 import { initStarsBackground } from './starsBackground.js';
 import { gameLoop } from './game/loop.js';
 import './game/input.js';
+import { restartGame } from './game/state.js';
 
 let gameStarted = false;
 
@@ -15,18 +16,18 @@ function initStart() {
     gameStarted = true;
     start.classList.add('hidden');
     requestAnimationFrame(gameLoop);
-}
+};
 
-function gameStart() {
-    const startBtn = document.querySelector('.start__btn');
-    startBtn.addEventListener('click', () => initStart());
+function startGame(selector, func) {
+    const playBtn = document.querySelector(selector);
+    playBtn.addEventListener('click', () => func());
 
     document.addEventListener('keydown', (e) => {
         if (e.code === "Enter") {
-            initStart();
+            func();
         }
     });
-};
+}
 
 initStarsBackground();
 function initGame() {
@@ -35,18 +36,8 @@ function initGame() {
         createGround();
         createPlatforms();
         createEnemy();
-        gameStart();
-        restartGame();
+        startGame('.start__btn', initStart);
+        startGame('.faile__btn', restartGame);
     });
 };
 initGame();
-export { initGame };
-
-function restartGame() {
-    const btnRetry = document.querySelector('.faile__btn');
-    btnRetry.addEventListener('click', () => {
-        document.querySelector('.faile').classList.add('hidden');
-        gameStart();
-        console.log('I see you');
-    });
-};
