@@ -1,6 +1,5 @@
 // hero //
 import { hero } from '../hero/hero.js';
-import { initGame } from '../script.js'; 
 
 document.addEventListener('keydown', (event) => {
     if (event.code === 'KeyD' || event.code === 'ArrowRight') {
