@@ -10,4 +10,8 @@ function updateCamera() {
     }
 }
 
-export { cameraX, updateCamera }
+function resetCamera() {
+    cameraX = 0;
+}
+
+export { cameraX, updateCamera, resetCamera }
