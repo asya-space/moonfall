@@ -7,7 +7,7 @@ import { createEnemy } from './enemies/createEnemies.js';
 import { initStarsBackground } from './starsBackground.js';
 import { gameLoop } from './game/loop.js';
 import './game/input.js';
-import { restartGame } from './game/state.js';
+import { gameTime, restartGame } from './game/state.js';
 
 let gameStarted = false;
 
@@ -38,6 +38,7 @@ function initGame() {
         createEnemy();
         startGame('.start__btn', initStart);
         startGame('.faile__btn', restartGame);
+        startGame('.winner__btn', restartGame);
     });
 };
 initGame();
