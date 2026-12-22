@@ -8,9 +8,10 @@ import { boss } from '../boss/boss';
 import { game, gameOver, gameWin } from '../game/state';
 import { canvas } from '../utils/canvas';
 
+const deadEnemies = [];
+
 function enemiesTakeDamage() {
-    const ballsToRemove = [],
-          deadEnemies = [];
+    const ballsToRemove = [];
 
     heroProjectiles.forEach(ball => {
         for (const enemy of enemies) {
@@ -77,4 +78,4 @@ function heroTakesDamage(projectiles, hero) {
     });
     removeItem(attackToRemove, projectiles);
 };
-export { enemiesTakeDamage, heroTakesDamage };
+export { enemiesTakeDamage, heroTakesDamage, deadEnemies };
