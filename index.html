@@ -34,7 +34,7 @@
                     </div>
                 </div>
 
-                <div class="faile hidden">
+                <div class="faile hidden popup">
                     <div class="faile__content">
                         <h2 class="faile__title"><img src="/icons/evil-moon.png" alt="moon-icon"> Game Over <img src="/icons/evil-moon.png" alt="moon-icon"></h2>
                         <h2 class="faile__subtitle">The stars have faded.</h2>
@@ -44,8 +44,13 @@
                     </div>
                 </div>
 
-                <div class="winner hidden">
+                <div class="winner hidden popup">
                     <div class="winner__content">
+                        <div class="winner__stats">
+                            <p class="winner__time">⏱ Time: <span id="finalTime">00:00</span></p>
+                            <p class="winner__defeat">⚔️ Enemies defeated: <span id="finalKills">0</span></p>
+                        </div>
+
                         <h2 class="winner__title"><img src="/icons/gold-moon.png" alt="moon-icon"> Victory! <img src="/icons/gold-moon.png" alt="moon-icon"></h2>
                         <h2 class="winner__subtitle">But just for now...</h2>
                         <p class="winner__recup">They promised the Moon would never fall. Were they right forever?</p>
