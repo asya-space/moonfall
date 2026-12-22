@@ -4,21 +4,21 @@
 .start {
     @include mix.popUp();
     gap: 1rem;
-    backdrop-filter: blur(6px);
+    backdrop-filter: var.$blur;
     z-index: 1000;
 
     &__content {
-        position: relative;
+        position: var.$rel;
         @include mix.content();
         width: min(600px, 900vw);
         border: 2px solid #87cefaaf;
         box-shadow:
-                0 0 20px #87cefa,
+                0 0 20px var.$start,
                 0 0 60px rgba(135,206,250,0.3);
     }
 
     &__img {
-        position: absolute;
+        position: var.$abs;
         bottom: 0;
         right: 0;
         z-index: 0;
@@ -28,8 +28,8 @@
         @include mix.title();
         font-size: 3rem;
         font-weight: 600;
-        text-shadow: 0 0 10px #87cefa;
-        color: #87cefa;
+        text-shadow: 0 0 10px var.$start;
+        color: var.$start;
     }
 
     &__subtitle {
@@ -40,7 +40,7 @@
     &__character {
         margin-bottom: 10px;
         @include mix.regular();
-        color: #87cefa;
+        color: var.$start;
     }
 
     &__controls {
@@ -49,8 +49,8 @@
 
     &__btn {
         @include mix.button();
-        background: linear-gradient(90deg,#87cefa,#ffb6d9);
-        color: #4a246f;
+        background: linear-gradient(90deg, var.$start, #ffb6d9);
+        color: var.$purple;
     }
 
 }

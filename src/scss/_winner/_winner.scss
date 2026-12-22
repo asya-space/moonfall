@@ -4,22 +4,37 @@
 .winner {
     @include mix.popUp();
     gap: 1rem;
-    backdrop-filter: blur(6px);
+    backdrop-filter: var.$blur;
     z-index: 1000;
 
     &__content {
-        position: relative;
+        position: var.$rel;
         @include mix.content();
-        width: min(500px, 900vw);
+        width: var.$popupWidth;
         min-height: 20em;
         background: linear-gradient(145deg,#414A5C,#71839D,#C0C0C0);
-        border: 2px solid #E8EDF2;
+        border: 2px solid var.$winner;
         box-shadow: 0 0 20px rgba(192, 192, 192, 0.4),
                     0 0 45px rgba(197, 190, 216, 0.2);
     }
 
+    &__stats {
+        margin-bottom: 20px;
+        color: var.$white;
+    }
+
+    &__time {
+        margin-bottom: 10px;
+    }
+
+    &__time,
+    &__defeat {
+        font-size: 18px;
+    }
+
     &__img {
-        position: absolute;
+        position: var.$abs;
+        border-radius: 20px;
         opacity: 0.8;
         right: 0;
         bottom: 0;
@@ -32,7 +47,7 @@
         font-weight: 600;
         text-shadow: 0 0 10px rgba(232, 237, 242, 0.8),
                      0 0 25px rgba(197, 190, 216, 0.5);
-        color: #E8EDF2;
+        color: var.$winner;
     }
 
     &__subtitle {
@@ -45,28 +60,48 @@
         margin-bottom: 60px;
         font-family: var.$title;
         font-size: 1.5rem;
-        color: #E8EDF2;
-        opacity: 0.7;
+        color: var.$winner;
     }
 
     &__up {
-        position: absolute;
+        position: var.$abs;
         width: 100%;
         left: 0;
         bottom: 27%;
-        background: linear-gradient(90deg,#87cefa,#ffb6d9);
-        color: #4a246f;
+        background: linear-gradient(90deg, var.$start,#ffb6d9);
+        color: var.$purple;
     }
 
     &__btn {
         @include mix.layersControl();
         @include mix.button();
-        background: linear-gradient(135deg, #E8EDF2, #929EAD);
+        background: linear-gradient(135deg, var.$winner, #929EAD);
         color: #252B38;
-        border: 1px solid #E8EDF2;
+        border: 1px solid var.$winner;
 
         &:hover {
             transform: scale(1.05);
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .winner {
+        &__content {
+            padding: 1.5rem;
+        }
+
+        &__title {
+            font-size: 1.5rem;
+        }
+
+        &__subtitle {
+            font-size: 1.1rem;
+        }
+
+        &__recup {
+            font-size: 1rem;
+            margin-bottom: 30px;
         }
     }
 }

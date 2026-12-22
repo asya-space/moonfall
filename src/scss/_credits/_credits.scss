@@ -1,0 +1,59 @@
+@use '../_abstracts/var.scss';
+@use '../_abstracts/mix.scss';
+
+.credits {
+    position: var.$abs;
+    padding: 15px;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    text-align: var.$ctr;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: var.$blur;
+    animation: scrollCredits 25s linear forwards;
+
+    &__second,
+    &__main {
+        margin: 30px 0;
+        font-size: 40px;
+        color: #d8b4fe;
+    }
+
+    &__main {
+        font-size: 40px;
+    }
+
+    &__third {
+        margin-top: 35px;
+        font-size: 30px;
+        color: #a78bfa;
+    }
+
+    &__subtitle,
+    &__name, 
+    &__up,
+    &__descr {
+        margin: 10px 0; 
+        color: var.$white();
+    }
+
+    &__up {
+        font-size: 26px;
+    }
+
+    &__descr,
+    &__name {
+        font-size: 24px;
+    }
+}
+
+@keyframes scrollCredits {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(calc(-100% - 100vh));
+    }
+}

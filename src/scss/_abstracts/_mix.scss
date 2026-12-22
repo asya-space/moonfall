@@ -49,7 +49,7 @@
     padding: 12px 24px;
     font-family: var.$title();
     font-weight: bold;
-    border: none;
+    border: var.$no;
     border-radius: 9px;
     cursor: pointer;
     transition: transform .2s;
@@ -60,6 +60,6 @@
 }
 
 @mixin layersControl {
-    position: relative;
+    position: var.$rel;
     z-index: 2;
 }

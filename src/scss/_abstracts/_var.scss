@@ -1,6 +1,15 @@
 $ctr: center;
+$abs: absolute;
+$rel: relative;
+$no: none;
+$fix: fixed;
+$popupWidth: min(500px, 90vw); 
+
 $pink: #ff69b4;
 $white: #ffffff;
+$purple: #4a246f;
+$start: #87cefa;
+$winner: #E8EDF2;
 
 $full: 100%;
 $flx: flex;
@@ -10,4 +19,4 @@ $title: 'Black Ops One', system-ui;
 $main: 'Cinzel', serif;
 
 
-$fix: fixed;
+$blur: blur(6px);

@@ -6,6 +6,7 @@
 @use './_failed/failed';
 @use './_start/start';
 @use './_winner/winner';
+@use './_credits/credits';
 
 * { 
     margin: 0; 
@@ -26,13 +27,13 @@ body {
 }
 
 .game-background {
-    position: absolute;
+    position: var.$abs;
     inset: 0;
     z-index: 0;
     background:
         radial-gradient(
             circle at center,
-            #4a246f 0%,
+            var.$purple 0%,
             #1f1036 40%,
             #090510 100%
         );
@@ -41,7 +42,7 @@ body {
 }
 
 .container {
-    position: relative;
+    position: var.$rel;
     padding: 30px;
     max-width: var.$full;
     z-index: 5;

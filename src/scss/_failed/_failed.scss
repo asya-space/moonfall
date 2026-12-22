@@ -4,24 +4,24 @@
 .faile {
     @include mix.popUp();
     backdrop-filter: blur(4px);
-    z-index: 9999;
+    z-index: 1000;
 
     &__content {
         @include mix.content();
-        position: relative;
-        width: min(500px, 900vw);
+        position: var.$rel;
+        width: var.$popupWidth;
         height: 20em;
-        background-image: none;
+        background-image: var.$no;
         background-color: rgba(0, 0, 0, 0.5);
-        border: 1px solid #ff69b4;
+        border: 1px solid var.$pink;
         box-shadow:
-                0 0 10px #ff69b4,
+                0 0 10px var.$pink,
                 0 0 60px rgba(255,105,180,0.3);
     }
 
     &__title {
         @include mix.title();
-        color: #ff69b4;
+        color: var.$pink;
     }
 
     &__subtitle {
@@ -43,7 +43,7 @@
     }
 
     &__img {
-        position: absolute;
+        position: var.$abs;
         opacity: 0.7;
         right: 0;
         bottom: 0;
@@ -53,8 +53,8 @@
     &__btn {
         @include mix.layersControl();
         @include mix.button();
-        background: linear-gradient(90deg,#ff69b4,#ffb6d9);
-        color: #4a246f;
+        background: linear-gradient(90deg, var.$pink,#ffb6d9);
+        color: var.$purple;
         &:hover {
             transform: scale(1.05);
         }
