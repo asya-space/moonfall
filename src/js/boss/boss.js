@@ -16,7 +16,7 @@ class Boss extends Enemy {
         this.y = y;
         this.h = h;
         this.w = h * bossImg.ratio;
-        this.hp = 1;
+        this.hp = 200;
         this.alive = true;
         this.maxHp = 200;
         this.state = 'fly';
