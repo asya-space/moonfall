@@ -34,9 +34,9 @@ Current progress includes:
 - ✅ Game mechanics
 - ✅ Physics
 - ✅ Collision system
-- 🚧 Animations
+- ✅ Animations
 - 🚧 Sound effects
-- 🚧 Level design
+- ✅ Level design
 
 ## Roadmap
 - Player movement
