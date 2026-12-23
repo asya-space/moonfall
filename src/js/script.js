@@ -1,13 +1,13 @@
 import '../scss/main.scss'
+import { createStars } from './UI/stars.js';
 import { images } from '../assets/images.js';
 import { preload } from './utils/preload.js';
 import { createGround } from './world/ground.js';
 import { createPlatforms } from './world/platforms.js';
 import { createEnemy } from './enemies/createEnemies.js';
-import { initStarsBackground } from './starsBackground.js';
 import { gameLoop } from './game/loop.js';
 import './game/input.js';
-import { gameTime, restartGame } from './game/state.js';
+import { restartGame } from './game/state.js';
 
 let gameStarted = false;
 
@@ -29,7 +29,6 @@ function startGame(selector, func) {
     });
 }
 
-initStarsBackground();
 function initGame() {
         preload(images, () => {
         createGround();
@@ -41,4 +40,6 @@ function initGame() {
         startGame('.winner__btn', restartGame);
     });
 };
+
+createStars(150);
 initGame();

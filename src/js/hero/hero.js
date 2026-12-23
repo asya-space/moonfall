@@ -1,17 +1,15 @@
 const heroW = 60;
 const heroH = heroW * (675 / 396);
-
-// object of hero just changing hero
  
 function createHero() {
     return {
-        x: 4500,
+        x: 60,
         y: 365,
         w: heroW,
         h: heroH,
         hp: 100,
         maxHp: 100,
-        speed: 5, // speed for moving
+        speed: 5,
         velocityX: 0,
         velocityY: 0,
         alive: true,

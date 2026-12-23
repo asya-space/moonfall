@@ -1,6 +1,6 @@
 import { hero } from './hero.js';
 import { WORLD_WIDTH, WORLD_HEIGHT } from '../utils/canvas.js';
-import { GRAVITY, GROUND_Y } from '../constants.js';
+import { GRAVITY } from '../constants.js';
 import { platforms } from '../world/platforms.js';
 import { ground } from '../world/ground.js';
 

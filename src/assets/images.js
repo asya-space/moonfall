@@ -50,7 +50,6 @@ bossImg.src = '/characters/boss.png';
 bossImg.ratio = 483 / 670;
 
 // weapon
-
 export const stick = new Image();
 stick.src = '/weapon/star-stick.png';
 stick.ratio = 208 / 62;

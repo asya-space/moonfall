@@ -25,13 +25,13 @@ import { heroTakesDamage } from './combat.js';
 import { drawParticles, updateParticles } from '../effects/particles.js';
 // UI
 import { drawHeroHpBar, drawBossHpBar } from '../UI/drawHealthBar.js';
-import { drawRemainingMonsters } from '../UI/remainingMosnters.js';
+import { drawRemainingMonsters } from '../UI/remainingMonsters.js';
 
 import { game } from '../game/state.js';
 
 function update() {
     if (game.state !== 'playing') return;
-    //if (gameState )
+
     updateHero();
     updateCamera();
     updateHeroAttacks();

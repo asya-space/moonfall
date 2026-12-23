@@ -19,7 +19,8 @@ class Enemy {
         this.w = w;
         this.h = h;
         this.x = platforms ? platforms.x : undefined;
-        this.y = platforms ? platforms.y - this.h : undefined; // where is the enemy (depends of his type => 'catMonster', etc.)
+        // where is the enemy (depends of his type => 'catMonster', etc.)
+        this.y = platforms ? platforms.y - this.h : undefined;
         this.hp = hp;
         this.maxHp = 30;
         this.hpBarTimer = 0;
@@ -154,7 +155,8 @@ class Enemy {
               distance = Math.abs(dx);
 
         this.x += this.velocityX * this.direction;
-        if (distance <= this.visionRange && this.lookingAtHero(hero)) { // if hero is too close, enemy will stop walking
+        // if hero is too close, enemy will stop walking
+        if (distance <= this.visionRange && this.lookingAtHero(hero)) {
             this.attackUpdate();
             this.velocityX = 2;
         };
@@ -173,8 +175,6 @@ class Enemy {
             this.hpBarTimer--;
         };
     }
-
-    createAttack() {} // just plug, every monster has one's attacking
 };
 
 class AirEnemy extends Enemy {
@@ -192,10 +192,12 @@ class AirEnemy extends Enemy {
     createAirWeapon() {
         let dx = getTargetHeroX() - weaponStartX(this),
         dy = getTargetHeroY() - weaponStartY(this),
+
         // normalize length of vector for weapon
         length = Math.sqrt((dx * dx) + (dy * dy));
         dx /= length;
         dy /= length;
+        
         // attacking vector
         const vx = dx * this.speed,
               vy = dy * this.speed;

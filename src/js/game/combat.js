@@ -7,6 +7,7 @@ import { boss } from '../boss/boss';
 
 import { game, gameOver, gameWin } from '../game/state';
 import { canvas } from '../utils/canvas';
+import { cameraX } from './camera';
 
 const deadEnemies = [];
 
@@ -22,7 +23,7 @@ function enemiesTakeDamage() {
                 
                 if (enemy.hp <= 0) {
                     enemy.alive = false;
-                    spawnParticles(             // x, y, color, count, speed
+                    spawnParticles(
                         enemy.x + enemy.w / 2,
                         enemy.y + enemy.h / 2,
                         enemy.deathColor,
@@ -32,12 +33,15 @@ function enemiesTakeDamage() {
                     deadEnemies.push(enemy);
                 };
 
-                break;                          // one ball hit enemy - ok. that's all, look at the next ball
+                break;
             };
         };
 
-        if (boss.hp > 0 && isColliding(ball, boss)) {
-            boss.hp -= ball.damage * 0.1; // good. that's enough difficult
+        const bossIsVisible = boss.x + boss.w > cameraX &&
+                              boss.x < cameraX + canvas.width;
+
+        if (bossIsVisible && boss.hp > 0 && isColliding(ball, boss)) {
+            boss.hp -= ball.damage * 0.1;
             ballsToRemove.push(ball);
             
             if (boss.hp <= 0 && !boss.isDead) {

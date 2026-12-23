@@ -1,4 +1,3 @@
-// hero //
 import { hero } from '../hero/hero.js';
 
 document.addEventListener('keydown', (event) => {

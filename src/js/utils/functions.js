@@ -1,5 +1,4 @@
 import { hero } from '../hero/hero.js';
-
 import { ctx } from './canvas.js';
 import { cameraX } from '../game/camera.js';
 
@@ -12,6 +11,7 @@ function removeItem(array, array2) {
         };
     });
 };
+
 // balls attacks
 function drawBalls(x, y, glowColor, color) {
 

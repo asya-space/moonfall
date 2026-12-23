@@ -121,7 +121,6 @@ class Boss extends Enemy {
         console.log('Boss is die');
         bossProjectiles.length = 0;
         this.deathTimer = 120;
-        // gameWon = true;
 
         for (let i = 0; i < 80; i++) {
             this.particles.push({

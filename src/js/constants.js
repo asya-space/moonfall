@@ -6,11 +6,11 @@ export const JUMP_FORCE = -13;
 export const MOVE_SPEED = 4.5;
 export const weaponSpeed = 8;
 export const MAGIC_COLORS = [
-    '#FFD700', // gold
-    '#FFB6C1', // pink
-    '#FF69B4', // hot pink
-    '#87CEFA', // sky blue
-    '#00FFFF', // cyan
-    '#DDA0DD', // purple
+    '#FFD700',
+    '#FFB6C1',
+    '#FF69B4',
+    '#87CEFA',
+    '#00FFFF',
+    '#DDA0DD',
     '#FFFFFF' 
 ];
