@@ -3,6 +3,7 @@
 @use './_abstracts/var.scss';
 @use './_abstracts/mix.scss';
 
+@use './_stars/stars';
 @use './_failed/failed';
 @use './_start/start';
 @use './_winner/winner';
@@ -22,23 +23,13 @@ body {
     font-family: var.$main();
     font-optical-sizing: auto;
     font-style: normal;
-    background-color: #0a0a0a;
+    background: radial-gradient(
+                    ellipse at center,
+                    #241033 0%,
+                    #170B24 45%,
+                    #0D0716 100%
+                );
     overflow: hidden;
-}
-
-.game-background {
-    position: var.$abs;
-    inset: 0;
-    z-index: 0;
-    background:
-        radial-gradient(
-            circle at center,
-            var.$purple 0%,
-            #1f1036 40%,
-            #090510 100%
-        );
-
-    min-height: 100vh;
 }
 
 .container {
