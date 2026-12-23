@@ -5,28 +5,27 @@
     position: var.$abs;
     padding: 15px;
     top: 100%;
-    left: 0;
-    width: 100%;
+    right: 0;
+    width: 25%;
     z-index: 9999;
     text-align: var.$ctr;
-    background-color: rgba(0, 0, 0, 0.5);
-    backdrop-filter: var.$blur;
+    background: transparent;
     animation: scrollCredits 25s linear forwards;
 
     &__second,
     &__main {
         margin: 30px 0;
-        font-size: 40px;
+        font-size: 25px;
         color: #d8b4fe;
     }
 
     &__main {
-        font-size: 40px;
+        font-size: 25px;
     }
 
     &__third {
         margin-top: 35px;
-        font-size: 30px;
+        font-size: 20px;
         color: #a78bfa;
     }
 
@@ -39,12 +38,12 @@
     }
 
     &__up {
-        font-size: 26px;
+        font-size: 20px;
     }
 
     &__descr,
     &__name {
-        font-size: 24px;
+        font-size: 20px;
     }
 }
 
