@@ -7,14 +7,16 @@ import { createPlatforms } from './world/platforms.js';
 import { createEnemy } from './enemies/createEnemies.js';
 import { gameLoop } from './game/loop.js';
 import './game/input.js';
-import { restartGame } from './game/state.js';
+import { restartGame, gameTime } from './game/state.js';
 
 let gameStarted = false;
 
 function initStart() {
+    if (gameStarted) return;
     const start = document.querySelector('.start');
     gameStarted = true;
     start.classList.add('hidden');
+    gameTime.startTimer();
     requestAnimationFrame(gameLoop);
 };
 
