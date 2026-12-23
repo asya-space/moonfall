@@ -4,7 +4,7 @@ import { enemies, createEnemy, monsterProjectiles } from '../enemies/createEnemi
 import { enemyProjectiles } from '../enemies/enemyData.js';
 import { heroProjectiles } from '../hero/heroAttack.js';
 import { resetCamera } from './camera.js';
-import { deadEnemies } from './combat.js';
+import { killedMonsters, resetKills } from './combat.js';
 
 const game = {
     state: 'playing'
@@ -44,8 +44,8 @@ function restartGame() {
     monsterProjectiles.length = 0;
     bossProjectiles.length = 0;
     heroProjectiles.length = 0;
-    deadEnemies.length = 0;
 
+    resetKills();
     resetCamera();
     gameTime.startTimer();
 
@@ -65,7 +65,7 @@ function gameWin() {
     const sec = gameTime.elapsedTime % 60;
 
     document.querySelector('#finalTime').textContent = `${String(min).padStart(2, '0')}:${String(sec).padStart(2, '0')}`;
-    document.querySelector('#finalKills').textContent = deadEnemies.length;
+    document.querySelector('#finalKills').textContent = `${killedMonsters}`;
 
 
     const winPopUp = document.querySelector('.winner');
