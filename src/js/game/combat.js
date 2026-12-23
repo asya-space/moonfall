@@ -9,10 +9,23 @@ import { game, gameOver, gameWin } from '../game/state';
 import { canvas } from '../utils/canvas';
 import { cameraX } from './camera';
 
-const deadEnemies = [];
+let killedMonsters = 0;
+
+function registerKill() {
+    killedMonsters++;
+};
+
+function resetKills() {
+    killedMonsters = 0;
+}
 
 function enemiesTakeDamage() {
-    const ballsToRemove = [];
+    const deadEnemies = [],
+          ballsToRemove = [];
+    const enemyIsVisible = (monster) => {
+        return (monster.x + monster.w > cameraX &&
+                monster.x < cameraX + canvas.width);
+    }
 
     heroProjectiles.forEach(ball => {
         for (const enemy of enemies) {
@@ -23,6 +36,7 @@ function enemiesTakeDamage() {
                 
                 if (enemy.hp <= 0) {
                     enemy.alive = false;
+                    registerKill();
                     spawnParticles(
                         enemy.x + enemy.w / 2,
                         enemy.y + enemy.h / 2,
@@ -37,11 +51,8 @@ function enemiesTakeDamage() {
             };
         };
 
-        const bossIsVisible = boss.x + boss.w > cameraX &&
-                              boss.x < cameraX + canvas.width;
-
-        if (bossIsVisible && boss.hp > 0 && isColliding(ball, boss)) {
-            boss.hp -= ball.damage * 0.1;
+        if (enemyIsVisible(boss) && boss.hp > 0 && isColliding(ball, boss)) {
+            boss.hp -= ball.damage * 0.2;
             ballsToRemove.push(ball);
             
             if (boss.hp <= 0 && !boss.isDead) {
@@ -82,4 +93,4 @@ function heroTakesDamage(projectiles, hero) {
     });
     removeItem(attackToRemove, projectiles);
 };
-export { enemiesTakeDamage, heroTakesDamage, deadEnemies };
+export { enemiesTakeDamage, heroTakesDamage, killedMonsters, registerKill, resetKills };
