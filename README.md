@@ -4,8 +4,11 @@ A small 2D platformer inspired by anime Sailor Moon TV-series, built with Vanill
 
 The project is currently under active development. At the moment, the core rendering system and basic game objects are being implemented, providing the foundation for future gameplay mechanics.
 
+Now you can try it here: [Moonfall Demo 1.0](https://moonfall.asyaspace.com/)
+
 Screenshot<br>
-<img width="100%" height="773" alt="image" src="https://github.com/user-attachments/assets/1f234301-138e-4d0a-8d1a-56439c1a0435" />
+<img width="100%" height="1123" alt="image" src="https://github.com/user-attachments/assets/d37e43d6-33ec-47cb-9081-9771f57f13ed" />
+
 
 
 ## Features
